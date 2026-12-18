@@ -1,0 +1,8 @@
+#privacy,.privacy-notice{padding:70px 10%;margin:0 2% 30px;background:#fff;border:1px solid #f0e2e4;border-radius:var(--radius-xl)}
+#privacy h2,.privacy-notice h2{font-size:clamp(30px,4vw,46px);font-weight:400;margin:15px 0}
+#privacy p,#privacy li,.privacy-notice p{max-width:850px;color:var(--muted);font-size:12px;line-height:1.8}
+#privacy ul{padding-left:20px}
+.consent-check{display:flex;gap:10px;align-items:flex-start;margin-top:16px!important;padding:13px;background:#fffafb;border:1px solid #ead7da;border-radius:14px;color:#65565a!important;font-size:10px!important;letter-spacing:0!important;line-height:1.6}
+.consent-check input{flex:none;margin-top:2px;accent-color:var(--pink)}
+.consent-check a{color:#985f6b;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:650px){#privacy,.privacy-notice{padding:45px 7%;margin:0 3% 22px;border-radius:var(--radius-lg)}}

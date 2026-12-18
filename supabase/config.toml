@@ -1,0 +1,18 @@
+# Set exact project ref from Supabase dashboard before CLI use.
+project_id = "YOUR_PROJECT_REF"
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173", "http://127.0.0.1:5173"]
+jwt_expiry = 3600
+# Signup remains disabled for the public demo. Enable only after approved privacy notice.
+enable_signup = false
+enable_anonymous_sign_ins = false
+
+[auth.email]
+enable_signup = false
+enable_confirmations = true
+
+[functions.submit-application]
+verify_jwt = false
