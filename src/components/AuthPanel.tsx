@@ -6,7 +6,7 @@ import { supabase } from '../lib/supabase';
 type Mode = 'login' | 'signup' | 'reset' | 'new-password';
 
 // Demo-stage kill switch: do not collect or send account credentials before launch approval.
-const authEnabled = false;
+const authEnabled = true;
 
 export default function AuthPanel() {
   const [mode, setMode] = useState<Mode>('login');
